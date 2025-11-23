@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Gaming Shop 2025</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <a data-page="home" class="active">Home</a>
+  <a data-page="about">About</a>
+  <a data-page="services">Services</a>
+  <a data-page="shop">Shop</a>
+  <a data-page="contact">Contact</a>
+</nav>
+
+<button id="cart-toggle">🛒 Cart</button>
+
+<section id="home" class="active">
+  <h1>Ultimate Gaming Shop 2025</h1>
+  <p style="text-align:center; max-width:600px; margin:auto;">High-performance gaming PCs, consoles, and accessories!</p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p style="text-align:center; max-width:600px; margin:auto;">
+    Welcome to Ultimate Gaming Shop 2025. We provide top-tier laptops, consoles, accessories, and custom PC builds. Join our community of gamers and experience innovation, quality, and excitement.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <p style="text-align:center; max-width:600px; margin:auto;">
+    Custom PC builds, upgrades, maintenance, and accessories to enhance your gaming experience.
+  </p>
+</section>
+
+<section id="shop">
+  <h2>Shop Our Products</h2>
+  <div class="category-tabs">
+    <button class="active" data-category="pc">Laptop</button>
+    <button data-category="console">Console</button>
+    <button data-category="accessory">Accessories</button>
+  </div>
+  <div class="products" id="product-container"></div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p style="text-align:center; max-width:600px; margin:auto;">Click below to send us a message!</p>
+  <button id="open-contact-form">Open Contact Form</button>
+</section>
+
+<!-- CART -->
+<div id="cart">
+  <h3>Your Cart</h3>
+  <div id="cart-items"></div>
+  <p id="total" style="text-align:center;">Total: $0</p>
+  <button id="checkout">Checkout</button>
+</div>
+
+<!-- CHECKOUT FORM -->
+<div id="checkout-form">
+  <h2 style="text-align:center;">Checkout</h2>
+  <form id="checkoutDetails" action="https://formspree.io/f/xyzvedqe" method="POST">
+    <label>Email:</label>
+    <input type="email" name="buyer_email" required>
+    <label>Shipping Address:</label>
+    <textarea name="shipping_address" required></textarea>
+    <select name="payment_method" required>
+      <option value="">Select Payment Method</option>
+      <option>Credit Card</option>
+      <option>PayPal</option>
+      <option>Cash on Delivery</option>
+    </select>
+    <input type="hidden" name="order_details" id="order_details_input">
+    <input type="hidden" name="total" id="total_input">
+    <button type="submit" class="submit">Submit Order</button>
+    <button type="button" class="cancel" id="cancel-checkout">Cancel</button>
+  </form>
+</div>
+
+<!-- CONTACT FORM -->
+<div id="contact-form-container">
+  <form id="contactForm" action="https://formspree.io/f/xyzvedqe" method="POST">
+    <h2>Contact Us</h2>
+    <label>Name:</label>
+    <input type="text" name="sender_name" required>
+    <label>Email:</label>
+    <input type="email" name="sender_email" required>
+    <label>Message:</label>
+    <textarea name="message" required></textarea>
+    <button type="submit" class="submit">Send</button>
+    <button type="button" class="cancel" id="cancel-contact">Cancel</button>
+  </form>
+</div>
+
+<!-- PRODUCT MODAL -->
+<div id="product-modal">
+  <div id="product-modal-content">
+    <span id="modal-close">&times;</span>
+    <img id="modal-img">
+    <h3 id="modal-name"></h3>
+    <p id="modal-price"></p>
+    <p id="modal-specs"></p>
+    <button id="modal-add-cart">Add to Cart</button>
+  </div>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
